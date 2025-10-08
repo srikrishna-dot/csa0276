@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+int main() {
+    int tomto=36,onion=20;
+    float rice=45.5;
+    float tomo_q,oni_q,ric_q;
+    scanf("%f %f %f",&tomo_q,&oni_q,&ric_q);
+    float total=(tomto*tomo_q)+(onion*oni_q)+(rice*ric_q);
+    float dis=total*0.1;
+    float net=total-dis;
+    int pay=net;
+    printf("date:08/10/2025\t\tSIMATS-KRISHNA GROECERY\n");
+    printf("----------------------------------------------\n");        
+    printf("s.no\t\titem\t\tqty\tprice\tamount\n");
+    printf("1\t\ttomato\t\t%.2f\t%d\t%.2f\n",tomo_q,tomto,(tomto*tomo_q));
+    printf("2\t\tonion\t\t%.2f\t%d\t%.2f\n",oni_q,onion,(onion*oni_q));
+    printf("3\t\trice\t\t%.2f\t%.1f\t%.2f\n",ric_q,rice,(rice*ric_q));
+    printf("----------------------------------------------\n");
+    printf("\t\ttotal\t\t\t%.2f\n",total);
+    printf("\t\tdiscount\t\t%.2f\n",dis);
+    printf("\t\tnet amount\t\t%.2f\n",net);
+    printf("\t\tpayable amount\t\t%d\n",pay);
+    printf("----------------------------------------------\n");
+    printf("thank you visit again\n");
+    return 0;
+}
